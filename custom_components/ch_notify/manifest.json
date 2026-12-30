@@ -1,0 +1,18 @@
+{
+  "domain": "ch_notify",
+  "name": "Notify 2.1.3 — 家庭通知中心",
+  "codeowners": [],
+  "single_config_entry": true,
+  "config_flow": true,
+  "dependencies": [
+    "notify",
+    "frontend",
+    "panel_custom",
+    "websocket_api",
+    "http"
+  ],
+  "documentation": "https://www.pushplus.plus/doc/guide/api.html",
+  "iot_class": "cloud_push",
+  "requirements": [],
+  "version": "2.1.3"
+}

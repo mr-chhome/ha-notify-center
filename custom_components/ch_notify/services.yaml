@@ -1,0 +1,22 @@
+send_rule:
+  name: 按规则发送
+  description: 使用已启用的规则和当前实体值，遵守冷却、免打扰及附加条件。
+  fields:
+    rule_id:
+      name: 规则 ID
+      required: true
+      selector:
+        text:
+    source:
+      name: 触发来源
+      description: 多来源规则请填两项列表，例如 ["binary_sensor.door", ""]，第二项为属性名，主状态填空字符串。
+      selector:
+        object:
+    before:
+      name: 变化前
+      selector:
+        text:
+    after:
+      name: 变化后
+      selector:
+        text:

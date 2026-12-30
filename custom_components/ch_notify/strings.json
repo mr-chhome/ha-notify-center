@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Notify 2.1.3 — 家庭通知中心",
+        "description": "确认启用。请在左侧「通知中心管理」配置渠道、接收人和通知规则。删除集成将永久清除配置与记录。"
+      }
+    },
+    "abort": {
+      "already_configured": "通知中心已启用。"
+    }
+  }
+}
